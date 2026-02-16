@@ -1,0 +1,226 @@
+/**
+ * Compatible Products Admin CSS
+ */
+
+.compat-products-settings {
+    max-width: 1200px;
+}
+
+.compat-products-header {
+    background: #fff;
+    padding: 20px;
+    margin: 20px 0;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+}
+
+.compat-products-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.compat-products-logo h2 {
+    margin: 0;
+    padding: 0;
+}
+
+.compat-products-logo .version {
+    background: #2271b1;
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+.compat-products-content {
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    gap: 20px;
+}
+
+@media (max-width: 1200px) {
+    .compat-products-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+.compat-products-main {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+}
+
+.compat-products-sidebar {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.compat-products-box {
+    background: #fff;
+    padding: 15px 20px;
+    border: 1px solid #ccd0d4;
+    border-radius: 4px;
+}
+
+.compat-products-box h3 {
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+}
+
+.compat-products-box h4 {
+    margin: 15px 0 5px;
+    font-size: 13px;
+}
+
+.compat-products-box code {
+    display: inline-block;
+    background: #f0f0f1;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 12px;
+}
+
+.compat-products-box ol,
+.compat-products-box ul {
+    margin: 10px 0;
+    padding-left: 20px;
+}
+
+.compat-products-box li {
+    margin: 5px 0;
+}
+
+.compat-products-types-list {
+    column-count: 2;
+    column-gap: 10px;
+}
+
+.compat-products-types-list li {
+    margin: 3px 0;
+}
+
+/* Cache Stats */
+.compat-products-cache-stats {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 0;
+    flex-wrap: wrap;
+}
+
+.compat-products-cache-stats .stat {
+    background: #f0f0f1;
+    padding: 5px 12px;
+    border-radius: 3px;
+}
+
+#compat-products-cache-status {
+    color: #00a32a;
+    font-weight: 500;
+}
+
+/* Test Form */
+.compat-products-test-form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 15px 0;
+}
+
+.compat-products-test-form label {
+    font-weight: 500;
+}
+
+.compat-products-test-form input[type="number"] {
+    width: 100px;
+}
+
+/* Test Results */
+.compat-products-test-results {
+    margin-top: 20px;
+}
+
+.compat-products-test-results.loading::before {
+    content: '';
+    display: block;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #ccc;
+    border-top-color: #2271b1;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+.compat-products-source-info {
+    background: #f0f6fc;
+    border: 1px solid #c3c4c7;
+    border-left: 4px solid #2271b1;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+}
+
+.compat-products-source-info h4 {
+    margin: 0 0 5px;
+}
+
+.compat-products-source-info .meta {
+    color: #666;
+    font-size: 13px;
+}
+
+.compat-products-results-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.compat-products-results-table th,
+.compat-products-results-table td {
+    padding: 8px 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.compat-products-results-table th {
+    background: #f0f0f1;
+    font-weight: 600;
+}
+
+.compat-products-results-table tr:hover {
+    background: #f9f9f9;
+}
+
+.compat-products-score {
+    display: inline-block;
+    background: #2271b1;
+    color: #fff;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.compat-products-type-badge {
+    display: inline-block;
+    background: #ddd;
+    padding: 2px 8px;
+    border-radius: 3px;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.compat-products-no-results {
+    padding: 20px;
+    text-align: center;
+    color: #666;
+    background: #f9f9f9;
+    border-radius: 4px;
+}
